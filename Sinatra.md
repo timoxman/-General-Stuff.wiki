@@ -14,13 +14,15 @@ Sinatra Base with Cucumber
   * how?
   * psql
   * create database "<db name>_test & _development";
-8. mkdir views
+8. `touch app/data_mapper_setup.rb` Create datamapper helper file
+  * Copy example
+9. `mkdir views`
   * This is where we will put our .erb files
-9. mkdir app/models
+10. `mkdir app/models`
   * this is where we will put our classes/models
-10. create Rakefile
+11. `touch Rakefile`
  * Contents Rakefile - copy example
-11. Amend Server.rb file - add to the top
+12. Amend Server.rb file - add to the top
 require "sinatra"
 require 'data_mapper'
 require 'rack-flash'
@@ -37,19 +39,19 @@ require_relative 'data_mapper_setup'
   #tells you where your views are..
   set :views, Proc.new { File.join(root, "", "views") }
 
-12. touch app/models/<modelname>.rb  - Create Model/Class file(s)
+13. touch app/models/<modelname>.rb  - Create Model/Class file(s)
 class Crowd
   include DataMapper::Resource
   property :id,     Serial # Serial means that it will be auto-incremented for every record
   has n, :person, through: Resource
 end
 
-13.
+14.Create helper file for tests.
 
 mkdir spec/features
 mkdir spec/features/helpers
 touch spec/features/helpers/helper.rb
-- create helper file for tests.
+
 
 
 19. `rackup` to test
