@@ -4,27 +4,27 @@ Sinatra Base with Cucumber
 1. `mkdir <projectname>` - Create Project Directory
 2.  `create_awesome_readme` Create awesome readme
   * whats the gem?
-2. `Bundle init` - Create Gemfile
+3. `Bundle init` - Create Gemfile
   * Contents of Gemfile - copy file
-3. `Bundle Install` - Install Gems
-4. `Rspec --init` - Initialise Rspec
-5. Update the `.rspec` file
+4. `Bundle Install` - Install Gems
+5. `Rspec --init` - Initialise Rspec
+6. Update the `.rspec` file
   * Copy example
-5. `git init` - initialise Git
-6. `cucumber-sinatra init --app \<projectname\> app/server.rb` -set up cucumber
-7. Create Database
+7. `git init` - initialise Git
+8. `cucumber-sinatra init --app \<projectname\> app/server.rb` -set up cucumber
+9. Create Database
   * how?
   * psql
   * create database "<db name>_test & _development";
-8. `touch app/data_mapper_setup.rb` Create datamapper helper file
+10. `touch app/data_mapper_setup.rb` Create datamapper helper file
   * Copy example
-9. `mkdir app/views`
+11. `mkdir app/views`
   * This is where we will put our .erb files
-10. `mkdir app/models`
+12. `mkdir app/models`
   * this is where we will put our classes/models
-11. `touch Rakefile`
+13. `touch Rakefile`
  * Contents of Rakefile - copy example
-12. Amend Server.rb file - add to the top:
+14. Amend Server.rb file - add to the top:
 
 require "sinatra"
 require 'data_mapper'
@@ -42,7 +42,7 @@ require_relative 'data_mapper_setup'
   #tells you where your views are..
   set :views, Proc.new { File.join(root, "", "views") }
 
-13. `touch app/models/<modelname>.rb`  - Create Model/Class file(s)
+15. `touch app/models/<modelname>.rb`  - Create Model/Class file(s)
 
 class \<ClassName\>
   include DataMapper::Resource
@@ -50,7 +50,7 @@ class \<ClassName\>
   has n, :person, through: Resource
 end
 
-14.Create helper file for Rspec tests.
+16.Create helper file for Rspec tests.
 
 `mkdir spec/features`
 `mkdir spec/features/helpers`
@@ -67,9 +67,9 @@ module SessionHelpers
 
 end
 
-15. `touch spec/features/\<modelName\>_spec.rb` - Create a user test in spec
+17. `touch spec/features/\<modelName\>_spec.rb` - Create a user test in spec
   * describe > context > it
-16. `touch spec/features/\<featureName\>_spec.rb`  - Create a rspec feature test 
+18. `touch spec/features/\<featureName\>_spec.rb`  - Create a rspec feature test 
 
 require_relative 'helpers/session'
 
@@ -81,13 +81,13 @@ feature > scenario
 - do something
 - expect
  
-17. `touch features/\<featureName\>.feature` (alternative to Rspec is Cucumber) - create a Cucumber Feature test 
+19. `touch features/\<featureName\>.feature` (alternative to Rspec is Cucumber) - create a Cucumber Feature test 
   * Feature > Scenario > Given - When - Then (- And)
-18 `touch features/\<featureName\>_steps.rb` - in addition to web steps this is what your cucumber actually runs
+20. `touch features/\<featureName\>_steps.rb` - in addition to web steps this is what your cucumber actually runs
 
 When(/^I enter "([^"]*)" in "([^"]*)"$/) do |player1name, field|
   fill_in(field, with: player1name)
 end
 
-19. `$ cucumber` - to test
-20. `$rackup` - to play
+21. `$ cucumber` - to test
+22. `$rackup` - to play
