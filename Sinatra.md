@@ -51,10 +51,9 @@ class \<ClassName\>
 end
 
 16. Create helper file for Rspec tests.
-
-`mkdir spec/features`
-`mkdir spec/features/helpers`
-`touch spec/features/helpers/helper.rb`
+  `mkdir spec/features`
+  `mkdir spec/features/helpers`
+  `touch spec/features/helpers/helper.rb`
 
 module SessionHelpers
 
@@ -66,10 +65,31 @@ module SessionHelpers
   end
 
 end
+17. Add to spec_helper.rb - to the top of file.
 
-17. `touch spec/features/\<modelName\>_spec.rb` - Create a user test in spec
+# Remember environment variables from week 1?
+ENV['RACK_ENV'] = 'test' # because we need to know what database to work with
+
+# this needs to be after ENV["RACK_ENV"] = 'test'
+# because the server needs to know
+# what environment it's running it: test or development.
+# The environment determines what database to use.
+
+#getting the server file.. this is in the route directory
+require './app/server'
+
+#clear up and empty the database after each test.
+require 'database_cleaner'
+
+require 'capybara/rspec'
+
+#tells capybara what the master class is called.
+Capybara.app = /<ControllerClass/>  (found in Server.rb)
+#Capybara.app = Sinatra::Application
+
+17. `touch spec/features/\<modelName\>_spec.rb` - Create a user test in Rspec
   * describe > context > it
-18. `touch spec/features/\<featureName\>_spec.rb`  - Create a rspec feature test 
+18. `touch spec/features/\<featureName\>_spec.rb`  - Create a Rspec feature test 
 
 require_relative 'helpers/session'
 
@@ -83,7 +103,7 @@ feature > scenario
  
 19. `touch features/\<featureName\>.feature` (alternative to Rspec is Cucumber) - create a Cucumber Feature test 
   * Feature > Scenario > Given - When - Then (- And)
-20. `touch features/\<featureName\>_steps.rb` - in addition to web steps this is what your cucumber actually runs
+20. `touch features/\<featureName\>_steps.rb` - in addition to web steps this is what your Cucumber actually runs
 
 When(/^I enter "([^"]*)" in "([^"]*)"$/) do |player1name, field|
   fill_in(field, with: player1name)
