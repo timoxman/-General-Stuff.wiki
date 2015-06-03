@@ -7,7 +7,7 @@ Sinatra Base with Cucumber
 2. `Bundle init` - Create Gemfile
   * Contents of Gemfile - copy file
 3. `Bundle Install` - Install Gems
-4. `Rspec --init' - Initialise Rspec
+4. `Rspec --init` - Initialise Rspec
 5. `git init` - initialise Git
 6. `cucumber-sinatra init --app \<projectname\> app/server.rb` -set up cucumber
 7. Create Database
