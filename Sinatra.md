@@ -9,14 +9,14 @@ Sinatra Base with Cucumber
 3. `Bundle Install` - Install Gems
 4. `Rspec --init' - Initialise Rspec
 5. `git init` - initialise Git
-6. `cucumber-sinatra init --app \<projectname\> app/server.rb`
+6. `cucumber-sinatra init --app \<projectname\> app/server.rb` -set up cucumber
 7. Create Database
   * how?
   * psql
   * create database "<db name>_test & _development";
 8. `touch app/data_mapper_setup.rb` Create datamapper helper file
   * Copy example
-9. `mkdir views`
+9. `mkdir app/views`
   * This is where we will put our .erb files
 10. `mkdir app/models`
   * this is where we will put our classes/models
