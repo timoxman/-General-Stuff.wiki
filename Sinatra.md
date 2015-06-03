@@ -24,7 +24,8 @@ Sinatra Base with Cucumber
   * this is where we will put our classes/models
 11. `touch Rakefile`
  * Contents Rakefile - copy example
-12. Amend Server.rb file - add to the top
+12. Amend Server.rb file - add to the top:
+
 require "sinatra"
 require 'data_mapper'
 require 'rack-flash'
@@ -41,7 +42,7 @@ require_relative 'data_mapper_setup'
   #tells you where your views are..
   set :views, Proc.new { File.join(root, "", "views") }
 
-13. touch app/models/<modelname>.rb  - Create Model/Class file(s)
+13. `touch app/models/<modelname>.rb`  - Create Model/Class file(s)
 
 class \<ClassName\>
   include DataMapper::Resource
@@ -49,11 +50,11 @@ class \<ClassName\>
   has n, :person, through: Resource
 end
 
-14.Create helper file for tests.
+14.Create helper file for Rspec tests.
 
-mkdir spec/features
-mkdir spec/features/helpers
-touch spec/features/helpers/helper.rb
+`mkdir spec/features`
+`mkdir spec/features/helpers`
+`touch spec/features/helpers/helper.rb`
 
 module SessionHelpers
 
@@ -88,5 +89,5 @@ When(/^I enter "([^"]*)" in "([^"]*)"$/) do |player1name, field|
   fill_in(field, with: player1name)
 end
 
-18. `$ cucumber` - to test
-19. `$rackup` - to play
+19. `$ cucumber` - to test
+20. `$rackup` - to play
