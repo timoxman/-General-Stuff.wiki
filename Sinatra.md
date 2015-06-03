@@ -50,7 +50,7 @@ class \<ClassName\>
   has n, :person, through: Resource
 end
 
-16.Create helper file for Rspec tests.
+16. Create helper file for Rspec tests.
 
 `mkdir spec/features`
 `mkdir spec/features/helpers`
