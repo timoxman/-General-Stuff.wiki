@@ -5,25 +5,24 @@ Sinatra Base with Cucumber
 2.  `create_awesome_readme` Create awesome readme
   * whats the gem?
 3. `Bundle init` - Create Gemfile
-  * Contents of Gemfile - copy file
+  * Contents of Gemfile - [example file](https://github.com/timoxman/-General-Stuff/blob/master/Gemfile) to copy
 4. `Bundle Install` - Install Gems
 5. `Rspec --init` - Initialise Rspec
 6. Update the `.rspec` file
-  * Copy example
+  * Contents of .rpsec - [example file](https://github.com/timoxman/-General-Stuff/blob/master/.rspec) to copy
 7. `git init` - initialise Git
 8. `cucumber-sinatra init --app \<projectname\> app/server.rb` -set up cucumber
 9. Create Database
-  * how?
-  * psql
+  * Use cmd: `$ psql`
   * create database "<db name>_test & _development";
 10. `touch app/data_mapper_setup.rb` Create datamapper helper file
-  * Copy example
+  * [Example file](https://github.com/timoxman/-General-Stuff/blob/master/data_mapper_setup.rb) - to copy
 11. `mkdir app/views`
   * This is where we will put our .erb files
 12. `mkdir app/models`
   * this is where we will put our classes/models
 13. `touch Rakefile`
- * Contents of Rakefile - copy example
+ * Contents of Rakefile - [example file](https://github.com/timoxman/-General-Stuff/blob/master/Rakefile) to copy
 14. Amend Server.rb file - add to the top:
 
 require "sinatra"
