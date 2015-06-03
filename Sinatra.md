@@ -65,6 +65,7 @@ module SessionHelpers
   end
 
 end
+
 17. Add to spec_helper.rb - to the top of file.
 
 # Remember environment variables from week 1?
