@@ -8,6 +8,8 @@ Sinatra Base with Cucumber
   * Contents of Gemfile - copy file
 3. `Bundle Install` - Install Gems
 4. `Rspec --init` - Initialise Rspec
+5. Update the `.rspec` file
+  * Copy example
 5. `git init` - initialise Git
 6. `cucumber-sinatra init --app \<projectname\> app/server.rb` -set up cucumber
 7. Create Database
@@ -52,6 +54,31 @@ mkdir spec/features
 mkdir spec/features/helpers
 touch spec/features/helpers/helper.rb
 
+module SessionHelpers
+
+  def sign_in(email, password)
+    # Capybara statements!!!
+    # visit '/sessions/new'
+    # fill_in 'password', with: password
+    # click_button 'Sign in'
+  end
+
+end
+
+15. `touch 
 
 
-19. `rackup` to test
+15. `touch spec/features/\<featurename\>_spec.rb' Create a capybara feature test 
+
+require_relative 'helpers/session'
+
+include SessionHelpers
+
+feature > scenario
+- visit
+- call helper
+- do something
+- expect
+
+18. `$ cucumber` - to test
+19. `$rackup` - to play
