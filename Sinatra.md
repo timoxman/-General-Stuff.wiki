@@ -3,21 +3,21 @@ Sinatra Base with Cucumber
 
 1. `mkdir <projectname>` - Create Project Directory
 2.  `create_awesome_readme` Create awesome readme
+  * whats the gem?
 2. `Bundle init` - Create Gemfile
   * Contents of Gemfile - copy file
 3. `Bundle Install` - Install Gems
 4. `Rspec --init' - Initialise Rspec
-5. git init - initialise Git
+5. `git init` - initialise Git
 6. `cucumber-sinatra init --app <projectname> app/server.rb'
 7. Create Database
   * how?
-psql
-create database "<db name>_test & _development";
-
+  * psql
+  * create database "<db name>_test & _development";
 8. mkdir views
   * This is where we will put our .erb files
 9. mkdir app/models
-  * this is where we will put our classes
+  * this is where we will put our classes/models
 10. create Rakefile
  * Contents Rakefile - copy example
 11. Amend Server.rb file - add to the top
@@ -44,4 +44,12 @@ class Crowd
   has n, :person, through: Resource
 end
 
-13. `rackup` to test
+13.
+
+mkdir spec/features
+mkdir spec/features/helpers
+touch spec/features/helpers/helper.rb
+- create helper file for tests.
+
+
+19. `rackup` to test
