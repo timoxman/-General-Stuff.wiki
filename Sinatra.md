@@ -42,7 +42,8 @@ require_relative 'data_mapper_setup'
   set :views, Proc.new { File.join(root, "", "views") }
 
 13. touch app/models/<modelname>.rb  - Create Model/Class file(s)
-class Crowd
+
+class \<ClassName\>
   include DataMapper::Resource
   property :id,     Serial # Serial means that it will be auto-incremented for every record
   has n, :person, through: Resource
@@ -65,10 +66,9 @@ module SessionHelpers
 
 end
 
-15. `touch 
-
-
-15. `touch spec/features/\<featurename\>_spec.rb' Create a capybara feature test 
+15. `touch spec/features/\<modelName\>_spec.rb` - Create a user test in spec
+  * describe > context > it
+16. `touch spec/features/\<featureName\>_spec.rb`  - Create a rspec feature test 
 
 require_relative 'helpers/session'
 
@@ -79,6 +79,14 @@ feature > scenario
 - call helper
 - do something
 - expect
+ 
+17. `touch features/\<featureName\>.feature` (alternative to Rspec is Cucumber) - create a Cucumber Feature test 
+  * Feature > Scenario > Given - When - Then (- And)
+18 `touch features/\<featureName\>_steps.rb` - in addition to web steps this is what your cucumber actually runs
+
+When(/^I enter "([^"]*)" in "([^"]*)"$/) do |player1name, field|
+  fill_in(field, with: player1name)
+end
 
 18. `$ cucumber` - to test
 19. `$rackup` - to play
