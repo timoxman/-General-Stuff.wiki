@@ -23,7 +23,7 @@ Sinatra Base with Cucumber
 10. `mkdir app/models`
   * this is where we will put our classes/models
 11. `touch Rakefile`
- * Contents Rakefile - copy example
+ * Contents of Rakefile - copy example
 12. Amend Server.rb file - add to the top:
 
 require "sinatra"
