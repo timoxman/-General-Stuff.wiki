@@ -11,7 +11,7 @@ Sinatra Base with Cucumber
 6. Update the `.rspec` file
   * Contents of .rpsec - [example file](https://github.com/timoxman/-General-Stuff/blob/master/.rspec) to copy
 7. `git init` - initialise Git
-8. `cucumber-sinatra init --app \<projectname\> app/server.rb` -set up cucumber
+8. `cucumber-sinatra init --app <projectName> app/server.rb` -set up cucumber
 9. Create Database
   * Use cmd: `$ psql`
   * create database "<db name>_test & _development";
@@ -34,14 +34,14 @@ Sinatra Base with Cucumber
   * [Example File](https://github.com/timoxman/-General-Stuff/blob/master/helper.rb%20-%20example)
 17. Add to spec_helper.rb - to the top of file.
  * [Code to copy](https://github.com/timoxman/-General-Stuff/blob/master/spec_helper.rb%20-%20edit)
-18. `touch spec/features/\<modelName\>_spec.rb` - Create a user test in Rspec
+18. `touch spec/features/<modelName>_spec.rb` - Create a user test in Rspec
   * describe > context > it
 19. `touch spec/features/<featureName>_spec.rb`  - Create a Rspec feature test 
   * [Example File](https://github.com/timoxman/-General-Stuff/blob/master/featureName_spec%20-%20example)
-19. `touch features/\<featureName\>.feature` (alternative to Rspec is Cucumber) - create a Cucumber Feature test 
+19. `touch features/<featureName>.feature` (alternative to Rspec is Cucumber) - create a Cucumber Feature test 
   * [Example file](https://github.com/timoxman/-General-Stuff/blob/master/cucumberFeature.feature%20-%20example)  
   * Feature > Scenario > Given - When - Then (- And)
-20. `touch features/\<featureName\>_steps.rb` - in addition to web steps these are the capybara statements that your cucumber tests actually run.
+20. `touch features/<featureName>_steps.rb` - in addition to web steps these are the capybara statements that your cucumber tests actually run.
   * [Example file](https://github.com/timoxman/-General-Stuff/blob/master/featureName.steps%20-%20example)
 21. `$ cucumber` - to test with Cucumber
 22. `$ spec` - to test with rspec
