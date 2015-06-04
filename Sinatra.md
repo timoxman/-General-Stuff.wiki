@@ -22,92 +22,27 @@ Sinatra Base with Cucumber
 12. `mkdir app/models`
   * this is where we will put our classes/models
 13. `touch Rakefile`
- * Contents of Rakefile - [example file](https://github.com/timoxman/-General-Stuff/blob/master/Rakefile) to copy
+ * Contents of Rakefile - [Example file](https://github.com/timoxman/-General-Stuff/blob/master/Rakefile) to copy
 14. Amend Server.rb file - add to the top:
-
-require "sinatra"
-require 'data_mapper'
-require 'rack-flash'
-require 'byebug'
-
-require_relative 'data_mapper_setup'
-
-  enable :sessions
-  use Rack::Flash
-
-  #This will allow us to use a new method in our server file, 'delete'
-  use Rack::MethodOverride
-
-  #tells you where your views are..
-  set :views, Proc.new { File.join(root, "", "views") }
-
+  * [Copy Code](https://github.com/timoxman/-General-Stuff/blob/master/server.rb%20-%20edit)
 15. `touch app/models/<modelname>.rb`  - Create Model/Class file(s)
-
-class \<ClassName\>
-  include DataMapper::Resource
-  property :id,     Serial # Serial means that it will be auto-incremented for every record
-  has n, :person, through: Resource
-end
-
+  * [Example file] (https://github.com/timoxman/-General-Stuff/blob/master/ModelName.rb%20-%20example)
 16. Create helper file for Rspec tests.
-  `mkdir spec/features`
-  `mkdir spec/features/helpers`
-  `touch spec/features/helpers/helper.rb`
-
-module SessionHelpers
-
-  def sign_in(email, password)
-    # Capybara statements!!!
-    # visit '/sessions/new'
-    # fill_in 'password', with: password
-    # click_button 'Sign in'
-  end
-
-end
-
+  * `mkdir spec/features`
+  * `mkdir spec/features/helpers`
+  * `touch spec/features/helpers/helper.rb`
+  * [Example File](https://github.com/timoxman/-General-Stuff/blob/master/helper.rb%20-%20example)
 17. Add to spec_helper.rb - to the top of file.
-
-# Remember environment variables from week 1?
-ENV['RACK_ENV'] = 'test' # because we need to know what database to work with
-
-# this needs to be after ENV["RACK_ENV"] = 'test'
-# because the server needs to know
-# what environment it's running it: test or development.
-# The environment determines what database to use.
-
-#getting the server file.. this is in the route directory
-require './app/server'
-
-#clear up and empty the database after each test.
-require 'database_cleaner'
-
-require 'capybara/rspec'
-
-#tells capybara what the master class is called.
-Capybara.app = /<ControllerClass/>  (found in Server.rb)
-#Capybara.app = Sinatra::Application
-
-17. `touch spec/features/\<modelName\>_spec.rb` - Create a user test in Rspec
+ *[Code to copy](https://github.com/timoxman/-General-Stuff/blob/master/spec_helper.rb%20-%20edit)
+18. `touch spec/features/\<modelName\>_spec.rb` - Create a user test in Rspec
   * describe > context > it
-18. `touch spec/features/\<featureName\>_spec.rb`  - Create a Rspec feature test 
-
-require_relative 'helpers/session'
-
-include SessionHelpers
-
-feature > scenario
-- visit
-- call helper
-- do something
-- expect
- 
+19. `touch spec/features/\<featureName\>_spec.rb`  - Create a Rspec feature test 
+  * [Example File](https://github.com/timoxman/-General-Stuff/blob/master/featureName_spec%20-%20example)
 19. `touch features/\<featureName\>.feature` (alternative to Rspec is Cucumber) - create a Cucumber Feature test 
+  * [Example file](https://github.com/timoxman/-General-Stuff/blob/master/cucumberFeature.feature%20-%20example)  
   * Feature > Scenario > Given - When - Then (- And)
-20. `touch features/\<featureName\>_steps.rb` - in addition to web steps this is what your Cucumber actually runs
-
-When(/^I enter "([^"]*)" in "([^"]*)"$/) do |player1name, field|
-  fill_in(field, with: player1name)
-end
-
-21. `$ cucumber` - to test
-22. `$rackup` - to play
+20. `touch features/\<featureName\>_steps.rb` - in addition to web steps these are the capybara statements that your cucumber tests actually run.
+  * [Example file](https://github.com/timoxman/-General-Stuff/blob/master/featureName.steps%20-%20example)
+21. `$ cucumber` - to test with Cucumber
+22. `$ rspec' - to test with rspec
+23. `$rackup` - to play
