@@ -23,6 +23,9 @@ Sinatra Base with Cucumber
   * This is where we will put our .erb files
 12. `mkdir app/models`
   * this is where we will put our classes/models
+  * `<link rel="stylesheet" href="css/styles.css">`
+13. `mkdir app/css`
+  * this is where we can put the css
 13. `touch Rakefile`
  * Contents of Rakefile - [Example file](https://github.com/timoxman/-General-Stuff/blob/master/Rakefile) to copy
 14. Amend Server.rb file - add to the top:
