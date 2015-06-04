@@ -1,6 +1,8 @@
 ##Steps
 Sinatra Base with Cucumber
 
+To fix - place of CSS file, addition of layout file
+
 1. `mkdir <projectname>` - Create Project Directory
 2.  `create_awesome_readme` Create awesome readme
   * whats the gem?
