@@ -7,11 +7,13 @@ Sinatra Base with Cucumber
 3. `Bundle init` - Create Gemfile
   * Contents of Gemfile - [example file](https://github.com/timoxman/-General-Stuff/blob/master/Gemfile) to copy
 4. `Bundle Install` - Install Gems
-5. `Rspec --init` - Initialise Rspec
-6. Update the `.rspec` file
+5. Rspec - `rspec --init` - Initialise Rspec
+6. Rspec - Update the `.rspec` file
   * Contents of .rpsec - [example file](https://github.com/timoxman/-General-Stuff/blob/master/.rspec) to copy
 7. `git init` - initialise Git
-8. `cucumber-sinatra init --app <projectName> app/server.rb` -set up cucumber
+8. Set up Cucumber, Rspec or both 
+  * `$ cucumber-sinatra init --app <projectName> app/server.rb` 
+  * `$ rspec-sinatra init --app  <projectName> lib/server.rb`
 9. Create Database
   * Use cmd: `$ psql`
   * create database "<db name>_test & _development";
@@ -27,7 +29,7 @@ Sinatra Base with Cucumber
   * [Copy Code](https://github.com/timoxman/-General-Stuff/blob/master/server.rb%20-%20edit)
 15. `touch app/models/<modelname>.rb`  - Create Model/Class file(s)
   * [Example file] (https://github.com/timoxman/-General-Stuff/blob/master/ModelName.rb%20-%20example)
-16. Create helper file for Rspec tests.
+16. Spec - Create helper file for Rspec tests.
   * `mkdir spec/features`
   * `mkdir spec/features/helpers`
   * `touch spec/features/helpers/helper.rb`
