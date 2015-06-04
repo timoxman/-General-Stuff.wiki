@@ -33,10 +33,10 @@ Sinatra Base with Cucumber
   * `touch spec/features/helpers/helper.rb`
   * [Example File](https://github.com/timoxman/-General-Stuff/blob/master/helper.rb%20-%20example)
 17. Add to spec_helper.rb - to the top of file.
- *[Code to copy](https://github.com/timoxman/-General-Stuff/blob/master/spec_helper.rb%20-%20edit)
+ * [Code to copy](https://github.com/timoxman/-General-Stuff/blob/master/spec_helper.rb%20-%20edit)
 18. `touch spec/features/\<modelName\>_spec.rb` - Create a user test in Rspec
   * describe > context > it
-19. `touch spec/features/\<featureName\>_spec.rb`  - Create a Rspec feature test 
+19. `touch spec/features/<featureName>_spec.rb`  - Create a Rspec feature test 
   * [Example File](https://github.com/timoxman/-General-Stuff/blob/master/featureName_spec%20-%20example)
 19. `touch features/\<featureName\>.feature` (alternative to Rspec is Cucumber) - create a Cucumber Feature test 
   * [Example file](https://github.com/timoxman/-General-Stuff/blob/master/cucumberFeature.feature%20-%20example)  
@@ -44,5 +44,5 @@ Sinatra Base with Cucumber
 20. `touch features/\<featureName\>_steps.rb` - in addition to web steps these are the capybara statements that your cucumber tests actually run.
   * [Example file](https://github.com/timoxman/-General-Stuff/blob/master/featureName.steps%20-%20example)
 21. `$ cucumber` - to test with Cucumber
-22. `$ rspec' - to test with rspec
+22. `$ spec` - to test with rspec
 23. `$rackup` - to play
