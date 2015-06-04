@@ -45,4 +45,4 @@ Sinatra Base with Cucumber
   * [Example file](https://github.com/timoxman/-General-Stuff/blob/master/featureName.steps%20-%20example)
 21. `$ cucumber` - to test with Cucumber
 22. `$ spec` - to test with rspec
-23. `$rackup` - to play
+23. `$ rackup` - to play
