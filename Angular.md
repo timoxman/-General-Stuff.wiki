@@ -31,3 +31,9 @@ npm install http-server -g
 http-server 
 webdriver-manager start (on new window)
 look on port : http://localhost:8080/ (view server here)
+
+touch e2e/conf.js
+```exports.config = {
+ seleniumAddress: 'http://localhost:4444/wd/hub',
+ specs: ['todo-spec.js']
+};```
