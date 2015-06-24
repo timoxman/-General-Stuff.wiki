@@ -12,3 +12,5 @@ To build an app with Angular, jQuery and JavaScript, tested with karma and Protr
 9. `npm install karma --save-dev`
 10. `npm install karma-jasmine karma-chrome-launcher karma-phantomjs-launcher --save-dev`
 11. `npm install -g karma-cli`
+12. touch test/karma.conf.js
+[file to copy](https://github.com/timoxman/-General-Stuff/wiki/karma.conf.js)
