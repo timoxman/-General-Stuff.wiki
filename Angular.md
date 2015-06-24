@@ -14,3 +14,5 @@ To build an app with Angular, jQuery and JavaScript, tested with karma and Protr
 11. `npm install -g karma-cli`
 12. touch test/karma.conf.js
 [file to copy](https://github.com/timoxman/-General-Stuff/blob/master/karma.conf.js)
+
+npm install -g protractor
