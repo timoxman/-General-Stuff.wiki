@@ -12,7 +12,22 @@ To build an app with Angular, jQuery and JavaScript, tested with karma and Protr
 9. `npm install karma --save-dev`
 10. `npm install karma-jasmine karma-chrome-launcher karma-phantomjs-launcher --save-dev`
 11. `npm install -g karma-cli`
-12. touch test/karma.conf.js
+12. `touch test/karma.conf.js`
 [file to copy](https://github.com/timoxman/-General-Stuff/blob/master/karma.conf.js)
 
-npm install -g protractor
+13. npm install -g protractor
+14. webdriver-manager update
+15. npm install --save-dev protractor
+install protractor ..? check with protractor --version
+16. npm start
+17. npm test
+
+java -version - get java version, load from here:
+download java kit
+http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
+npm install --save http-server
+npm install http-server -g
+http-server 
+webdriver-manager start (on new window)
+look on port : http://localhost:8080/ (view server here)
