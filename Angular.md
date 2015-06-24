@@ -37,3 +37,6 @@ touch e2e/conf.js
  seleniumAddress: 'http://localhost:4444/wd/hub',
  specs: ['todo-spec.js']
 };```
+
+touch e2e/featureTest_feature_spec.js - create feature test
+protractor test/e2e/conf.js - run protractor
