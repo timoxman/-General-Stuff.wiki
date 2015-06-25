@@ -15,21 +15,21 @@ To build an app with Angular, jQuery and JavaScript, tested with karma and Protr
 12. `touch test/karma.conf.js`
 [file to copy](https://github.com/timoxman/-General-Stuff/blob/master/karma.conf.js)
 
-13. npm install -g protractor
-14. webdriver-manager update
-15. npm install --save-dev protractor
+13. `npm install` -g protractor
+14. `webdriver-manager update`
+15. `npm install --save-dev protractor`
 install protractor ..? check with protractor --version
-16. npm start
-17. npm test
-
+16. `npm start`
+17. `npm test`
+18. 
 java -version - get java version, load from here:
 download java kit
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-npm install --save http-server
-npm install http-server -g
-http-server 
-webdriver-manager start (on new window)
+19. 'npm install --save http-server'
+20. 'npm install http-server -g'
+21. 'http-server' -starts a server
+22. webdriver-manager start (on new window - starts another server)
 look on port : http://localhost:8080/ (view server here)
 
 touch e2e/conf.js
@@ -40,3 +40,6 @@ touch e2e/conf.js
 
 touch e2e/featureTest_feature_spec.js - create feature test
 protractor test/e2e/conf.js - run protractor
+
+http-server - start server
+
