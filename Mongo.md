@@ -14,6 +14,7 @@ To set up a Mongo database:
 8. mongo - open mongo shell
   * use pairs - in the mongo shell (first time)
 9. npm start - starts database
+  * if it errors check nothing else is running which could contend!
 
 
 
