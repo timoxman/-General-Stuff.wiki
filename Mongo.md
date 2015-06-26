@@ -12,5 +12,10 @@ To set up a Mongo database:
 6. run mongod and you should have a server running which you will need to keep running whenever you want to access database
 7. mongod - starts mongod database server
 8. mongo - open mongo shell
-  * use pairs - in the mongo shell
+  * use pairs - in the mongo shell (first time)
 9. npm start - starts database
+
+
+
+Other things to do in Mongo Shell:
+db.dropdatabase() - if you double your database! 
