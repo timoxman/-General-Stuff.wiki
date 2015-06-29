@@ -39,6 +39,44 @@ end
 13. `app/views/<entity>s/index.html.erb` - Create View 
 14. `$ bin/rails g model <entity> name:string`
 
+15. 
+
+<% if @locations.any? %>
+  <% @locations.each do |location| %>
+    <h2><%= location.name %></h2>
+  <% end %>
+<% else %>
+  <h1>No locations yet</h1>
+<% end %>
+
+<%= link_to "Add a location", new_location_path %>
+
+
+16. form (using simple forms gem)
+
+<% if @location.errors.any? %>
+  <section id="errors">
+    <h2> <%= pluralize(@location.errors.count, "error") %> prohibited this location from being saved: </h2>
+    <ul>
+      <% @location.errors.full_messages.each do |message| %>
+        <li><%= message %></li>
+      <% end %>
+    </ul>
+  </section>
+<% end %>
+
+
+<%= simple_form_for @location do |f| %>
+  <%= f.input :name, label: 'The name of your location' %>
+  <%= f.input :description, placeholder: 'fill description of location here' %>
+  <%= f.input :film, label: 'What film is it from' %>
+  <%= f.input :latitude %>
+  <%= f.input :longitude %>
+  <%= f.input :address, hint: 'this will be auto populated from the map'%>
+  <%= f.submit %>
+<% end %>
+
+
 You might also find it useful to know generally what these data types are used for:
 
 :string - is for small data types such as a title. (Should you choose string or text?)
@@ -56,8 +94,8 @@ You might also find it useful to know generally what these data types are used f
 
 
 Other common commands to be used:
+
 1. `$ bin/rake routes` - view all routes.
 2. `$ bin/rails server` starts rails server
-3. 
-
+3. `$ rails d` - destroy what you have done before. 
 
