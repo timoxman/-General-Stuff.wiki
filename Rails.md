@@ -20,7 +20,7 @@ end
 9. Then, in your spec/rails_helper.rb file add the following require statement below the other require statements:
 `require 'capybara/rails'` - This lets you use Capybara in your testing environment for the purpose of writing end user acceptance tests.
 
-### CRUD - list/Index
+### CRUD - List(Index page)
 10. Build feature tests here: `spec/features/<entity>s_feature_spec.rb`:
 ```ruby
 require 'rails_helper'
@@ -61,8 +61,8 @@ end
   end
 ```
 
-### CRUD - new & show
-16. new form (using simple forms gem) `app/views/<entity>/new.html.erb`
+### CRUD - Create(new) & Read(show)
+16. new form (using [simple forms gem](https://github.com/plataformatec/simple_form)) `app/views/<entity>/new.html.erb`
 ```erb
 <%= simple_form_for @location do |f| %>
   <%= f.input :name, label: 'The name of your location' %>
@@ -85,9 +85,9 @@ end
 <p><%= @location.address %></p>
 ```
 
-18. Update controller `app/controllers/<entity>sController.rb
+18. Update controller `app/controllers/<entity>sController.rb`
 ```ruby
-def new
+  def new
     @location = Location.new
   end
 
@@ -104,22 +104,12 @@ def new
   def show
     @location = Location.find(params[:id])
   end
-````
-
-
-
-```erb
-<%= simple_form_for @location do |f| %>
-  <%= f.input :name, label: 'The name of your location' %>
-  <%= f.input :description, placeholder: 'fill description of location here' %>
-  <%= f.input :film, label: 'What film is it from' %>
-  <%= f.input :latitude %>
-  <%= f.input :longitude %>
-  <%= f.input :address, hint: 'this will be auto populated from the map'%>
-  <%= f.submit %>
-<% end %>
 ```
 
+### Update & Delete
+19. To come later!
+
+```erb
 <% if @location.errors.any? %>
   <section id="errors">
     <h2> <%= pluralize(@location.errors.count, "error") %> prohibited this location from being saved: </h2>
@@ -130,7 +120,7 @@ def new
     </ul>
   </section>
 <% end %>
-
+```
 
 You might also find it useful to know generally what these data types are used for:
 
@@ -147,8 +137,10 @@ You might also find it useful to know generally what these data types are used f
 :integer - is for whole numbers.
 :primary_key - unique key that can uniquely identify each row in a table
 
+####Active Record
+1. [Data types](https://github.com/timoxman/-General-Stuff/wiki/ARDataTypes)
 
-Other common commands to be used:
+####Other common commands to be used:
 
 1. `$ bin/rake routes` - view all routes.
 2. `$ bin/rails server` starts rails server
