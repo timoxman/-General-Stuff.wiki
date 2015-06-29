@@ -20,7 +20,8 @@ How to build a Rails App, in a few easy steps:
 `require 'capybara/rails'` - This lets you use Capybara in your testing environment for the purpose of writing end user acceptance tests.
 10. Build feature tests here: `spec/features/restaurants_feature_spec.rb`:
 
-```require 'rails_helper'
+```ruby
+require 'rails_helper'
 
 feature 'restaurants' do
   context 'no restaurants have been added' do
@@ -30,4 +31,5 @@ feature 'restaurants' do
       expect(page).to have_link 'Add a restaurant'
     end
   end
-end```
+end
+```
