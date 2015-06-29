@@ -10,8 +10,7 @@ How to build a Rails App, in a few easy steps:
 ```group :test do
        gem 'rspec-rails'
        gem 'capybara'
-     end
-```
+     end```
 
 6. `bundle`
 7. `$ bin/rails g rspec:install`
