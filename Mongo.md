@@ -14,8 +14,8 @@ To set up a Mongo database:
 11. `$ npm start` - starts database (do this in another new bash terminal)
   * if it errors check nothing else is running which could contend!
   * Other things to try if it doesn't work
-    * bower update
-    * npm update
+    * `bower update`
+    * `npm update`
 
 
 
