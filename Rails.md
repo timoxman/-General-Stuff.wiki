@@ -11,6 +11,7 @@ How to build a Rails App, in a few easy steps:
        gem 'capybara'
      end
 ```
+
 6. `bundle`
 7. `$ bin/rails g rspec:install`
 8. Add to `.rspec` file
