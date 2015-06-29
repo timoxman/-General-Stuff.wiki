@@ -8,10 +8,25 @@ How to build a Rails App, in a few easy steps:
 4. `bin/rake db:create RAILS_ENV=test` - create test database 
 5. Testing - add to gem file
  ``` group :test do
-    gem 'rspec-rails'
-    gem 'capybara'
-  end```
+       gem 'rspec-rails'
+       gem 'capybara'
+     end```
 6. bundle
 7. bin/rails g rspec:install
 8. Add to .rspec file
   * [copy this](https://github.com/timoxman/-General-Stuff/blob/master/.rspec)
+9. Then, in your spec/rails_helper.rb file add the following require statement below the other require statements:
+`require 'capybara/rails'` - This lets you use Capybara in your testing environment for the purpose of writing end user acceptance tests.
+10. Build feature tests here: `spec/features/restaurants_feature_spec.rb`:
+
+`require 'rails_helper'
+
+feature 'restaurants' do
+  context 'no restaurants have been added' do
+    scenario 'should display a prompt to add a restaurant' do
+      visit '/restaurants'
+      expect(page).to have_content 'No restaurants yet'
+      expect(page).to have_link 'Add a restaurant'
+    end
+  end
+end`
