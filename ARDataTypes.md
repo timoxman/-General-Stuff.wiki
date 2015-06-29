@@ -1,3 +1,4 @@
+#Active Record - Data Types
 You might also find it useful to know generally what these data types are used for:
 
 * :string - is for small data types such as a title. (Should you choose string or text?)
