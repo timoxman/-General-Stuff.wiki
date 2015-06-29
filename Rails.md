@@ -37,9 +37,9 @@ end
 11. Changes in config/routes
   * `get 'locations' => 'locations#index'` - which links up the '/restaurants' URL to the index action on the restaurants controller.
   * `resources :locations` - shortcut for creating all the commonly used routes associated with a resource
-12. `$ bin/rails g controller <entity>s` - create controller
-13. `$ touch app/views/<entity>s/index.html.erb` - Create View 
-14. `$ bin/rails g model <entity> name:string` - create model
+12. `$ bin/rails g controller <entity>s` - Create controller
+13. `$ touch app/views/<entity>s/index.html.erb` - Create view 
+14. `$ bin/rails g model <entity> name:string` - Create model
 15. Create .erb file
   * contains link to show records
 ```erb
