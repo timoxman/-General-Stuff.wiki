@@ -1,5 +1,6 @@
 How to build a Rails App, in a few easy steps:
 
+### Setup
 1.  `$ gem install rails`
 2. `$ rails new <app-name> -d postgresql -T` 
   * This will create your app directory.
