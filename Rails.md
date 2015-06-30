@@ -155,6 +155,10 @@ end
 4. Update `routes.rb` ???
 5. `$ bin/rails g migration AddRestaurantIdToReviews restaurant:belongs_to` - add association
 6. Update models
+```ruby
+  has_many :comments
+  belongs_to :blog
+```
 
 
 ####Other Stuff
