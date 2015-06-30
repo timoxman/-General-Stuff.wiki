@@ -134,7 +134,7 @@ describe Restaurant, type: :model do
 end
 ```
 
-
+1. [Add Devise](https://github.com/timoxman/-General-Stuff/wiki/RailsUser)
 
 
 ####Active Record
