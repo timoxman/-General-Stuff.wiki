@@ -153,7 +153,8 @@ describe Restaurant, type: :model do
 end
 ```
 4. Update `routes.rb` ???
-5. `$ bin/rails g migration AddRestaurantIdToReviews restaurant:belongs_to`
+5. `$ bin/rails g migration AddRestaurantIdToReviews restaurant:belongs_to` - add association
+6. Update models
 
 
 ####Other Stuff
