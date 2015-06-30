@@ -122,6 +122,21 @@ end
 <% end %>
 ```
 
+###Associations
+1. New Gem 
+2. Feature Test
+3. Unit Test (utilises shoulda)
+```ruby
+require 'spec_helper'
+
+describe Restaurant, type: :model do
+  it { is_expected.to have_many :reviews }
+end
+```
+
+
+
+
 ####Active Record
 1. [Data types](https://github.com/timoxman/-General-Stuff/wiki/ARDataTypes)
 
