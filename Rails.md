@@ -1,7 +1,7 @@
 How to build a Rails App, in a few easy steps:
 
 ### Setup
-1.  `$ gem install rails`
+1.  `$ gem install rails` - once only puts rails on your machine.
 2. `$ rails new <app-name> -d postgresql -T` 
   * This will create your app directory.
 3. `$ bin/rake db:create` - create development database
@@ -123,8 +123,27 @@ end
 ```
 
 ###Associations
-1. New Gem 
+1. `gem 'shoulda'` add new Gem to gemfile. 
 2. Feature Test
+```ruby
+require 'rails_helper'
+
+feature 'reviewing' do
+  before {Restaurant.create name: 'KFC'}
+
+  scenario 'allows users to leave a review using a form' do
+     visit '/restaurants'
+     click_link 'Review KFC'
+     fill_in "Thoughts", with: "so so"
+     select '3', from: 'Rating'
+     click_button 'Leave Review'
+
+     expect(current_path).to eq '/restaurants'
+     expect(page).to have_content('so so')
+  end
+
+end
+```
 3. Unit Test (utilises shoulda)
 ```ruby
 require 'spec_helper'
@@ -133,9 +152,13 @@ describe Restaurant, type: :model do
   it { is_expected.to have_many :reviews }
 end
 ```
+4. Update `routes.rb` ???
+5. `$ bin/rails g migration AddRestaurantIdToReviews restaurant:belongs_to`
 
+
+####Other Stuff
 1. [Add Devise](https://github.com/timoxman/-General-Stuff/wiki/RailsUser)
-
+2. [Add Paperclip](https://github.com/timoxman/-General-Stuff/wiki/Paperclip)
 
 ####Active Record
 1. [Data types](https://github.com/timoxman/-General-Stuff/wiki/ARDataTypes)
