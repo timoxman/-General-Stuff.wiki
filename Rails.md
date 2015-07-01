@@ -148,12 +148,13 @@ end
 ```ruby
 require 'spec_helper'
 
-describe Restaurant, type: :model do
-  it { is_expected.to have_many :reviews }
+describe Blog, type: :model do
+  it { is_expected.to have_many :comments }
 end
 ```
 4. Update `routes.rb` ???
-5. `$ bin/rails g migration AddRestaurantIdToReviews restaurant:belongs_to` - add association
+  * nested routes - maybe nested shallow routes
+5. `$ bin/rails g migration AddBlogIdToComments Blog:belongs_to` - add association
 6. Update models
 ```ruby
   has_many :comments
@@ -164,6 +165,7 @@ end
 ####Other Stuff
 1. [Add Devise](https://github.com/timoxman/-General-Stuff/wiki/RailsUser)
 2. [Add Paperclip](https://github.com/timoxman/-General-Stuff/wiki/Paperclip)
+3. [Javascript & Rails Comms](https://github.com/timoxman/-General-Stuff/wiki/RailsJS)
 
 ####Active Record
 1. [Data types](https://github.com/timoxman/-General-Stuff/wiki/ARDataTypes)
