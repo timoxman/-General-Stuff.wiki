@@ -15,5 +15,6 @@ end
 (new - in the form, to add the file select) `<%= f.file_field :image %>`
 6. To view the saved image:
 (index - view thumbnail) `<%= image_tag restaurant.image.url(:thumb) %>`
-7. To the controller add `image` to your permits statement.
+7. To the controller add `:image` to your permits statement.
 
+Instructions taken from [yelpv3](https://github.com/makersacademy/course/blob/master/rails/yelpv3.md#adding-images-to-restaurants)
