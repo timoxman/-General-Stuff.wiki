@@ -109,6 +109,7 @@ end
 ### Update & Delete
 19. To come later!
 
+### Random bit of error handling code?
 ```erb
 <% if @location.errors.any? %>
   <section id="errors">
