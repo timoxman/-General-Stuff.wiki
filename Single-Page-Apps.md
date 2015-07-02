@@ -4,6 +4,7 @@ Advice - get a multi page rails app up working first, then refactor into a singl
 
 * Back end with Rails - Simples!
 * front end with native JS and jQuerry
+
 or
 * [Unobtrusive Javascript](http://www.ujs4rails.com/resources/usage-documentation.html)
 * [Angular](http://www.angularonrails.com/ruby-on-rails-angularjs-single-page-application/) - because we know this. (maybe not the best)
