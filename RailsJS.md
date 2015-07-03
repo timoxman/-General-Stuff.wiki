@@ -1,6 +1,6 @@
 Many ways to get interaction between JS and Rails
 
-1. Option 1 - pass data from Rails -> JS
+####Option 1 - pass data from Rails -> JS
 Rails - `app/controllers/<entity>s_controller.rb`
 ```ruby
   def api
@@ -16,7 +16,7 @@ var url = '/locations/api'
   })
 ```
 
-2. Option 2. - Use URL parameters, pass data from JS --> Rails
+####Option 2. - Use URL parameters, pass data from JS --> Rails
   * only allows you to pass to the new page and not the create page
 Javascript - `app/assets/javascripts/<entity>s.js`
 ```js
