@@ -1,6 +1,6 @@
 Many ways to get interaction between JS and Rails
 
-####Option 1 - pass data from Rails -> JS
+####Option 1. - pass data from Rails --> JS
 Rails - `app/controllers/<entity>s_controller.rb`
 ```ruby
   def api
