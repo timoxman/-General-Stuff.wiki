@@ -34,3 +34,38 @@ Ruby
     film = params[:film]
 end
 ```
+
+####OPtion 3. JS-->Rails
+JavaScript
+```js
+$(document).ready(function() {
+
+  $('.endorsements-link').on('click', function(event){
+      event.preventDefault();
+
+      var endorsementCount = $(this).siblings('.endorsements_count');
+
+      $.post(this.href, function(response){
+        endorsementCount.text(response.new_endorsement_count);
+    })
+  })
+})
+```
+There's a lot going on here, so let's break it down line by line.
+
+* $(document).ready is a jQuery method that makes sure the page is fully loaded before the JS fires.
+* $('.endorsements-link').on('click', – when the user clicks on an HTML element with the class 'endorsements-link'...
+* var endorsementCount – make a new variable called endorsementCount...
+* $(this).siblings('.endorsements_count') – and tell that to refer to the HTML element with class 'endorsements_count' that's next to the current element (we need to do this weirdness because we're getting a span element that's next to the link being clicked)...
+* $.post – and then make a post request...
+* this.href – to the very same URL specified by the link that just got clicked...
+* response.new_endorsement_count – and grab the response of that request...
+* endorsementCount.text(response.new_endorsement_count) – and overwrite the endorsementCount element we defined before with that response (which will be the number of endorsements).
+
+```ruby
+  def create
+    @review = Review.find(params[:review_id])
+    @review.endorsements.create
+    render json: {new_endorsement_count: @review.endorsements.count}
+  end
+```
