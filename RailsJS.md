@@ -18,6 +18,7 @@ var url = '/locations/api'
 
 ####Option 2. - Use URL parameters, pass data from JS --> Rails
   * only allows you to pass to the new page and not the create page
+
 Javascript - `app/assets/javascripts/<entity>s.js`
 ```js
 window.open("/locations/new?posa=" + marker.position.A + "&posf=" + marker.position.F + "&address=" + result + "&film=" + film, "_self")
