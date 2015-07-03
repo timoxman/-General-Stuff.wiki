@@ -25,15 +25,11 @@ window.open("/locations/new?posa=" + marker.position.A + "&posf=" + marker.posit
 ```
 Ruby
 ```ruby
-def new
-    @location = Location.find(params[:location_id])
-    @scene = Scene.find(params[:scene_id])
-    @current_visits = Visit.where("scene_id = ?", params[:scene_id]).all
-    @visit = Visit.new
-    @movie = @scene.movie.name
-    # raise params[:scene_id]
-    if params[:scene_id] == 0
-      raise "go off and create a movie, location and scene"
-    end
-  end
+ def new
+    lat = params[:posa]
+    lng = params[:posf]
+    address = params[:address]
+    location = Location.create(latitude: lat, longitude: lng, address: address, user_id: current_user.id)
+    film = params[:film]
+end
 ```
