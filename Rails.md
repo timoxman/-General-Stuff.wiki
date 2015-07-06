@@ -170,6 +170,7 @@ end
 
 ####Active Record
 1. [Data types](https://github.com/timoxman/-General-Stuff/wiki/ARDataTypes)
+2. [Joining tables](https://github.com/timoxman/-General-Stuff/wiki/ARjoins)
 
 ####Other common commands to be used:
 
