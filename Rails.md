@@ -41,6 +41,7 @@ end
 12. `$ bin/rails g controller <entity>s` - Create controller
 13. `$ touch app/views/<entity>s/index.html.erb` - Create view 
 14. `$ bin/rails g model <entity> name:string` - Create model
+15. `$ bin/rake db:migrate` - create table from model
 15. Create `index.html.erb` file
   * contains link to show records
 ```erb
