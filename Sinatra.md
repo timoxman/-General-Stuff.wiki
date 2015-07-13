@@ -1,7 +1,7 @@
 ##Steps
 Sinatra Base with Cucumber
 
-To fix - place of CSS file, addition of layout file
+To do/ fix - addition of layout file -where?
 
 1. `mkdir <projectname>` - Create Project Directory
 2.  `create_awesome_readme` Create awesome readme
@@ -25,8 +25,8 @@ To fix - place of CSS file, addition of layout file
   * This is where we will put our .erb files
 12. `mkdir app/models`
   * this is where we will put our classes/models
-  * `<link rel="stylesheet" href="css/styles.css">`
-13. `mkdir app/css`
+  * `<link rel="stylesheet" href="css/styles.css">` - check style sheet in public will link from here?
+13. `mkdir app/public/css`
   * this is where we can put the css
 13. `touch Rakefile`
  * Contents of Rakefile - [Example file](https://github.com/timoxman/-General-Stuff/blob/master/Rakefile) to copy
