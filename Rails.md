@@ -41,11 +41,11 @@ end
 12. `$ bin/rails g controller <entity>s` - Create controller
 13. `$ touch app/views/<entity>s/index.html.erb` - Create view 
 14. `$ bin/rails g model <entity> name:string` - Create model
-15. Create .erb file
+15. Create `index.html.erb` file
   * contains link to show records
 ```erb
 <% if @<entity>s.any? %>
-  <% @<entity>s.each do |location| %>
+  <% @<entity>s.each do |<entity>| %>
     <%= link_to <entity>.name, <entity>_path(<entity>) %>
   <% end %>
 <% else %>
