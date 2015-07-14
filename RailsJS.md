@@ -73,3 +73,20 @@ There's a lot going on here, so let's break it down line by line.
     render json: {new_endorsement_count: @review.endorsements.count}
   end
 ```
+
+####Option 4
+Unproven method
+
+```ruby
+params[:data_value]
+```
+
+```js
+var array = [1, 2, 3, 4, 5];
+
+$.ajax({
+        url : "/customurl",
+        type : "post",
+        data : { data_value: JSON.stringify(array) }
+    });
+```
