@@ -147,6 +147,7 @@ feature 'reviewing' do
 end
 ```
 3. Unit Test (utilises shoulda) in `spec/models/<entity>_spec.rb`
+* the entity is described in the singular.
 ```ruby
 require 'rails_helper'
 
