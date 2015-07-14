@@ -74,13 +74,15 @@ There's a lot going on here, so let's break it down line by line.
   end
 ```
 
-####Option 4
+####Option 4 JS -->> Ruby
 Unproven method
 
+Ruby
 ```ruby
 params[:data_value]
 ```
 
+Javascript
 ```js
 var array = [1, 2, 3, 4, 5];
 
