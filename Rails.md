@@ -146,7 +146,7 @@ feature 'reviewing' do
 
 end
 ```
-3. Unit Test (utilises shoulda)
+3. Unit Test (utilises shoulda) in `spec/models/<entity>_spec.rb`
 ```ruby
 require 'spec_helper'
 
