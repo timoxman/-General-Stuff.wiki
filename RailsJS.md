@@ -1,6 +1,10 @@
 Many ways to get interaction between JS and Rails
 
 ####Option 1. - pass data from Rails --> JS
+Rails - `routes.rb`
+
+`get 'locations/api' => 'locations#api'`
+
 Rails - `app/controllers/<entity>s_controller.rb`
 ```ruby
   def api
