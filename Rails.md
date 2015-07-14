@@ -148,7 +148,7 @@ end
 ```
 3. Unit Test (utilises shoulda) in `spec/models/<entity>_spec.rb`
 ```ruby
-require 'spec_helper'
+require 'rails_helper'
 
 describe Blog, type: :model do
   it { is_expected.to have_many :comments }
