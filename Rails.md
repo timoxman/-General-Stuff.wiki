@@ -157,7 +157,7 @@ end
 ```
 4. Update `routes.rb` ???
   * nested routes - maybe nested shallow routes
-5. `$ bin/rails g migration AddBlogIdToComments Blog:belongs_to` - add association
+5. A blog has many comments: `$ bin/rails g migration AddBlogIdToComments Blog:belongs_to` - add association
 6. Update models
 ```ruby
   has_many :comments
