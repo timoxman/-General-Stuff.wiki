@@ -1,15 +1,17 @@
 ###Interview
 
 * What was your role on your final makers project, why did you choose that role? What was your best contribution?
-????WHY
+DONT CARE ABOUT APP, WHAFFLE ON. BACKEND - WHAT TECH? GET THERE QUICKER.
 * What has been your favourite coding project to date? why?
-?? DONT ASK HOW.. LEARNT/ENJOYED
-EMBER - OH GO AND DISCOVER MORE..
+
+*WHATS THE LAST CONFERENCE MEET UP YOU WENT TO? - WHAT DID YOU LEARN? - SHOWED  INETEREST AND PASSION FOR SHIRTS.
+
 * What's your least favourite technology?
 * Where do you see yourself in 5 years?
 * What's your biggest weakness when coding?
-???? TURN IT ROUND QUICKER
+ENCAPSULATION - HOW ARE YOU GOING TO IMPROVE YOUR WEAKNESS.
 * What three purposes are there for using a debugging tool? - debug, find out how it works, monitor performance
+SIMPLIER - ERROR_FINDER, SUGGESTED HOW IT IT WORKS.. DIDN'T FOLLOW IT UP.
 * What does SOLID stand for?
   * Single responsibility principle
 a class should have only a single responsibility (i.e. only one potential change in the software's specification should be able to affect the specification of the class)
@@ -29,9 +31,7 @@ QUALITY - FIT FOR PURPOSE
   * When you fork a repository from another source, Upstream refers to the main repo where you took the fork from. This command allows you to take further changes from the original source and add them to your fork of the code.
 * Describe your workflow
 * What is the advantage in designing a RESTful API?
-CODING PRINCPLE ROUTES, WITH MEANINGFUL NAMES
-RESTFUL API - NOT SURE
+DONT SAY TECH SHIT IF YOU DON'T KNOW WHAT IT MEANS
 * What do you think the biggest challenge will be in this role?
-POSITIVE SPIN - SMALL SUPPORT NETWORK, 
+DEVELOPING API - NEW STUFF, DO IT IN RAILS - TURN IT ROUND QUICKER.
 * On day 1 what tasks do you think you'll be most helpful at? 
-ASK WHAT YOU NEED.. FIND WHAT YOU NEED - DOCS, TESTING SUPPORT SENOIR DEVS..
