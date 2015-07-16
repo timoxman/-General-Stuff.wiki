@@ -26,10 +26,10 @@ java -version - get java version, load from here:
 download java kit
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-19. 'npm install --save http-server'
-20. 'npm install http-server -g'
-21. 'http-server' -starts a server
-22. webdriver-manager start (on new window - starts another server)
+19. `npm install --save http-server`
+20. `npm install http-server -g`
+21. `http-server` -starts a server
+22. `webdriver-manager start` (on new window - starts another server)
 look on port : http://localhost:8080/ (view server here)
 
 touch e2e/conf.js
