@@ -13,7 +13,7 @@ To build an app with Angular, jQuery and JavaScript, tested with karma and Protr
 9. `npm install karma --save-dev`           yes
 10. `npm install karma-jasmine karma-chrome-launcher karma-phantomjs-launcher --save-dev` yes
 12. `npm install -g karma-cli`              yes
-13. touch .gitignore                        yes
+13. `touch .gitignore`                      yes
 ```
 bower_components
 node_modules
