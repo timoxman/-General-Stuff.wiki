@@ -19,7 +19,7 @@ bower_components
 node_modules
 ```
 12. `touch test/karma.conf.js`
-[file to copy](https://github.com/timoxman/-General-Stuff/blob/master/karma.conf.js)
+[file to copy](https://github.com/timoxman/-General-Stuff/blob/master/karma.conf.js) yes
 
 13. `npm install` -g protractor
 14. `webdriver-manager update`
