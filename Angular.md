@@ -12,7 +12,12 @@ To build an app with Angular, jQuery and JavaScript, tested with karma and Protr
 8. `npm init`
 9. `npm install karma --save-dev`
 10. `npm install karma-jasmine karma-chrome-launcher karma-phantomjs-launcher --save-dev`
-11. `npm install -g karma-cli`
+12. `npm install -g karma-cli`
+13. touch .gitignore
+```
+bower_components
+node_modules
+```
 12. `touch test/karma.conf.js`
 [file to copy](https://github.com/timoxman/-General-Stuff/blob/master/karma.conf.js)
 
@@ -45,4 +50,3 @@ touch e2e/featureTest_feature_spec.js - create feature test
 protractor test/e2e/conf.js - run protractor
 
 http-server - start server
-
