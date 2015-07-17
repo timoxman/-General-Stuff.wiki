@@ -7,8 +7,8 @@ To build an app with Angular, jQuery and JavaScript, tested with karma and Protr
 3. `bower install bootstrap --save`       yes
 4. `bower install angular --save`         yes
 5. `bower install angular-resource —save` yes
-6. `bower install angular-mocks --save-dev`
-7. `bower install angular-route --save-dev`
+6. `bower install angular-mocks --save-dev` yes
+7. `bower install angular-route --save-dev` yes
 8. `npm init`
 9. `npm install karma --save-dev`
 10. `npm install karma-jasmine karma-chrome-launcher karma-phantomjs-launcher --save-dev`
@@ -34,10 +34,12 @@ http://www.oracle.com/technetwork/java/javase/downloads/index.html
 look on port : http://localhost:8080/ (view server here)
 
 touch e2e/conf.js
-```exports.config = {
+```js
+exports.config = {
  seleniumAddress: 'http://localhost:4444/wd/hub',
  specs: ['todo-spec.js']
-};```
+};
+```
 
 touch e2e/featureTest_feature_spec.js - create feature test
 protractor test/e2e/conf.js - run protractor
