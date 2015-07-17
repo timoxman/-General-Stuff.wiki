@@ -21,7 +21,7 @@ node_modules
 12. `touch test/karma.conf.js`
 [file to copy](https://github.com/timoxman/-General-Stuff/blob/master/karma.conf.js) yes
 
-13. `npm install` -g protractor
+13. `npm install -g protractor`
 14. `webdriver-manager update`
 15. `npm install --save-dev protractor`
 install protractor ..? check with protractor --version
