@@ -3,10 +3,10 @@ To build an app with Angular, jQuery and JavaScript, tested with karma and Protr
 ###Steps
 1. `mkdir <projectname>` yes
 1. `bower init`
-2. `bower install jquery --save` yes
-3. `bower install bootstrap --save` yes
-4. `bower install angular --save` yes
-5. `bower install angular-resource —save`
+2. `bower install jquery --save`          yes
+3. `bower install bootstrap --save`       yes
+4. `bower install angular --save`         yes
+5. `bower install angular-resource —save` yes
 6. `bower install angular-mocks --save-dev`
 7. `bower install angular-route --save-dev`
 8. `npm init`
