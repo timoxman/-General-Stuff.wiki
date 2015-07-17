@@ -9,11 +9,11 @@ To build an app with Angular, jQuery and JavaScript, tested with karma and Protr
 5. `bower install angular-resource —save` yes
 6. `bower install angular-mocks --save-dev` yes
 7. `bower install angular-route --save-dev` yes
-8. `npm init`
-9. `npm install karma --save-dev`
-10. `npm install karma-jasmine karma-chrome-launcher karma-phantomjs-launcher --save-dev`
-12. `npm install -g karma-cli`
-13. touch .gitignore
+8. `npm init`                               yes
+9. `npm install karma --save-dev`           yes
+10. `npm install karma-jasmine karma-chrome-launcher karma-phantomjs-launcher --save-dev` yes
+12. `npm install -g karma-cli`              yes
+13. touch .gitignore                        yes
 ```
 bower_components
 node_modules
