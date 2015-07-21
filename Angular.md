@@ -19,9 +19,9 @@ bower_components
 node_modules
 ```
 *  don’t put secrets.yml in .gitignore
+
 12. `touch test/karma.conf.js`
 [file to copy](https://github.com/timoxman/-General-Stuff/blob/master/karma.conf.js) yes
-
 13. `npm install -g protractor`
 14. `webdriver-manager update`
 15. `npm install --save-dev protractor`
