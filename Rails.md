@@ -58,7 +58,7 @@ end
 16. Update controller
 ```ruby
   def index
-    @locations = Location.all
+    @<entity>s = <Entity>.all
   end
 ```
 
@@ -173,6 +173,10 @@ end
 ####Active Record
 1. [Data types](https://github.com/timoxman/-General-Stuff/wiki/ARDataTypes)
 2. [Joining tables](https://github.com/timoxman/-General-Stuff/wiki/ARjoins)
+3. [Active Record Commands](https://github.com/timoxman/-General-Stuff/wiki/ARCmds)
+
+####Migrations & Scaffolding
+1. [Migrations](https://github.com/timoxman/-General-Stuff/wiki/Migrations)
 
 ####Other common commands to be used:
 
