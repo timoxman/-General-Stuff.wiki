@@ -177,6 +177,7 @@ end
 
 ####More Rails
 1. [Rails Models](https://github.com/timoxman/-General-Stuff/wiki/RailsModels)
+2. [Rails Error Handling](https://github.com/timoxman/-General-Stuff/wiki/RailsErrorHandle)
 
 ####Migrations & Scaffolding
 1. [Rails Migrations](https://github.com/timoxman/-General-Stuff/wiki/RailsMigrations)
