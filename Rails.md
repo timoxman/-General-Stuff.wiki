@@ -179,7 +179,7 @@ end
 1. [Rails Models](https://github.com/timoxman/-General-Stuff/wiki/RailsModels)
 
 ####Migrations & Scaffolding
-1. [Migrations](https://github.com/timoxman/-General-Stuff/wiki/Migrations)
+1. [Rails Migrations](https://github.com/timoxman/-General-Stuff/wiki/RailsMigrations)
 
 ####Other common commands to be used:
 
