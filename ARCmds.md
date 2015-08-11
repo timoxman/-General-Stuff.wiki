@@ -18,6 +18,7 @@ t.save
 <Entity>.limit(10) - only bring back 10 records
 <Entity>.where(column: "value")
 <Entity>.first
+
 Blog.find(1).comments => returns an array of comments
 ```
 
