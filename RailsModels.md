@@ -11,3 +11,8 @@ Contained within Model..
 * `validates_format_of :<column> with: /regex/` - check format with a regular expression
 * `validates_inclusion_of :age, in: 21..99` - checks a value is within a range
 * `validates_exclusion_of :age, in: 0..21, message: "sorry you must be over 21"` - is outside a range
+
+or
+```
+validates :status, presence: true, length: { minimum:3 }
+```
