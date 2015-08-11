@@ -26,6 +26,17 @@ t = <Entity>.find(<id>)
 t.<column> = "asdasd"
 t.save
 ```
+```
+t = <Entity>.find(<id>)
+t.attributes = { <column1>: "asdasd",
+                 <column2>: "qwereqwe" }
+t.save
+```
+```
+t = <Entity>.find(<id>)
+t.update(  <column1>: "asdasd",
+           <column2>: "qwereqwe" )
+```
 
 
 ####Delete
