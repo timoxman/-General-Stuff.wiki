@@ -40,3 +40,9 @@ t.update(  <column1>: "asdasd",
 
 
 ####Delete
+```
+<Entity>.find(<id).distroy
+```
+```
+<Entity>.distroy_all
+```
