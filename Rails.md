@@ -175,6 +175,7 @@ end
 2. [Joining tables](https://github.com/timoxman/-General-Stuff/wiki/ARjoins)
 3. [Active Record Commands](https://github.com/timoxman/-General-Stuff/wiki/ARCmds)
 
+####More Rails
 1. [Rails Models](https://github.com/timoxman/-General-Stuff/wiki/RailsModels)
 
 ####Migrations & Scaffolding
