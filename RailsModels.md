@@ -2,5 +2,5 @@
 
 Contained within Model..
 ```
-validates_precence_of :<column>
+validates_presence_of :<column>
 ```
