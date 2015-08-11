@@ -15,6 +15,6 @@ validates_uniqueness_of :<column>
 
 `validates_acceptance_of :<column>` make sure value is true e.g.. acceptance check box
 `validates_length_of :<column>, minimum: 3` - length of field
-`validates_format_of :<column> with: /regex/`
-`validates_inclusion_of :age, in: 21..99`
-`validates_exclusion_of :age, in: 0..21, message: "sorry you must be over 21"`
+`validates_format_of :<column> with: /regex/` - check format with a regular expression
+`validates_inclusion_of :age, in: 21..99` - checks a value is within a range
+`validates_exclusion_of :age, in: 0..21, message: "sorry you must be over 21"` - is outside a range
