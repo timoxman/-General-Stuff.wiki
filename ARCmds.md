@@ -1,8 +1,9 @@
 ####Create
-* <variable> = <Entity>.new
-* <varible>.<column> = "whatever"
-* t.save
-
+```
+<variable> = <Entity>.new
+<varible>.<column> = "whatever"
+t.save
+```
 <Entity>.create(<column>: "  ",)
 
 ####Read
