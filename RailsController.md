@@ -9,6 +9,17 @@ def <function>
 end
 ```
 
+###code for apis
+```
+  def show
+    @zombie = Zombie.find(params[:id])
+
+    respond_to do |format|
+      format.xml {render json: @zombie }
+    end
+  end
+```
+
 ###Directing to views
 `render action: '<viewname>'` this is going to map to the view called `status.html.erb`
 `redirect_to(<path>)` or 
