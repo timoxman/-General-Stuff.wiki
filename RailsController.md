@@ -1,6 +1,7 @@
 Code to include within the controller modules.
 
 ###code
+A before action allows us to run some code before each other module has been done, this is good to return some data from active record or to check some authorization.
 ```ruby
 before_action :<function>, only: [:edit, :update, :destroy]
 def <function>
