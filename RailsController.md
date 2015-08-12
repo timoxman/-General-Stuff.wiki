@@ -10,7 +10,7 @@ end
 ```
 
 ###code for apis
-```
+```ruby
   def show
     @zombie = Zombie.find(params[:id])
 
