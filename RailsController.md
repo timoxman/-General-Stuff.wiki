@@ -1,7 +1,7 @@
 Code to include within the controller modules.
 
 ###code
-```
+```ruby
 before_action :<function>, only: [:edit, :update, :destroy]
 def <function>
    @<entity> = <Enitity>.find(params[:id])
