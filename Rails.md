@@ -176,12 +176,11 @@ end
 3. [Active Record Commands](https://github.com/timoxman/-General-Stuff/wiki/ARCmds)
 
 ####More Rails
-1. [Rails Models](https://github.com/timoxman/-General-Stuff/wiki/RailsModels)
-2. [Rails Error Handling](https://github.com/timoxman/-General-Stuff/wiki/RailsErrorHandle)
-3. [Rails Views](https://github.com/timoxman/-General-Stuff/wiki/RailsViews)
-
-####Migrations & Scaffolding
-1. [Rails Migrations](https://github.com/timoxman/-General-Stuff/wiki/RailsMigrations)
+1. [Rails Views](https://github.com/timoxman/-General-Stuff/wiki/RailsViews)
+2. [Rails Models](https://github.com/timoxman/-General-Stuff/wiki/RailsModels)
+3. [Rails Controllers](https://github.com/timoxman/-General-Stuff/wiki/RailsController)
+4. [Rails Error Handling](https://github.com/timoxman/-General-Stuff/wiki/RailsErrorHandle)
+5. [Rails Migrations & Scffolding](https://github.com/timoxman/-General-Stuff/wiki/RailsMigrations)
 
 ####Other common commands to be used:
 
