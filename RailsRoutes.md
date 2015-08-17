@@ -5,8 +5,8 @@ Routes are held in:
 `resources :<entity>s`
 
 ####Root Routes
-* default location of your application.
-*`root to: "<entity>s#index"`
+* Default location for the start of your application.
+* `root to: "<entity>s#index"`
 
 ####Named Routes
 * `get '/all' => '<entity>s#index' as: 'all_tweets'`
