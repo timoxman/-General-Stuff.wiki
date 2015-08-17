@@ -179,8 +179,9 @@ end
 1. [Rails Views](https://github.com/timoxman/-General-Stuff/wiki/RailsViews)
 2. [Rails Models](https://github.com/timoxman/-General-Stuff/wiki/RailsModels)
 3. [Rails Controllers](https://github.com/timoxman/-General-Stuff/wiki/RailsController)
-4. [Rails Error Handling](https://github.com/timoxman/-General-Stuff/wiki/RailsErrorHandle)
-5. [Rails Migrations & Scffolding](https://github.com/timoxman/-General-Stuff/wiki/RailsMigrations)
+4. [Rails Routes](https://github.com/timoxman/-General-Stuff/wiki/RailsRoutes)
+5. [Rails Error Handling](https://github.com/timoxman/-General-Stuff/wiki/RailsErrorHandle)
+6. [Rails Migrations & Scaffolding](https://github.com/timoxman/-General-Stuff/wiki/RailsMigrations)
 
 ####Other common commands to be used:
 
