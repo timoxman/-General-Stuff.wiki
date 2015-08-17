@@ -2,7 +2,7 @@ Routes are held in:
 `appname/config/routes.rb`
 
 ####Set up standard routes
-`resources <entity>s`
+`resources :<entity>s`
 
 ####Root Routes
 * default location of your application.
