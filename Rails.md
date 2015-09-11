@@ -188,3 +188,4 @@ end
 1. `$ bin/rake routes` - view all routes.
 2. `$ bin/rails server` starts rails server
 3. `$ rails d` - destroy what you have done before. 
+4. `$ rails c` - Rails console, gives you scratch pad in dev
